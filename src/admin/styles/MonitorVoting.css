@@ -1,0 +1,68 @@
+.monitor-container {
+    min-height: 100vh;
+    background-color: #f4f4f4;
+    padding: 40px 20px;
+}
+
+.monitor-container h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.stats-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.stats-card {
+    background-color: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.stats-card h2 {
+    margin-bottom: 15px;
+}
+
+.stats-card p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.results-section {
+    background-color: white;
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.results-section h2 {
+    margin-bottom: 20px;
+}
+
+.results-section p {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.results-section button {
+    padding: 12px 25px;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.results-section button:hover {
+    background-color: gray;
+}

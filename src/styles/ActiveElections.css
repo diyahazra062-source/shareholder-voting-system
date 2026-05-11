@@ -1,0 +1,49 @@
+.elections-container {
+    min-height: 100vh;
+    background-color: #f4f4f4;
+    padding: 40px 20px;
+}
+
+.elections-container h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 42px;
+}
+
+.elections-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.election-card {
+    background-color: white;
+    width: 320px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.election-card h2 {
+    margin-bottom: 20px;
+}
+
+.election-card p {
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+.election-card button {
+    padding: 10px 20px;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.election-card button:hover {
+    background-color: gray;
+}

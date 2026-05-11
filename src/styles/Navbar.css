@@ -1,0 +1,21 @@
+.navbar {
+    background-color: black;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+.navbar a:hover {
+    color: gray;
+}
+.navbar div {
+    display: flex;
+    gap: 25px;
+}

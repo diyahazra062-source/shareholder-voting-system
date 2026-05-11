@@ -1,0 +1,73 @@
+.manage-election-container {
+    min-height: 100vh;
+    background-color: #f4f4f4;
+    padding: 40px 20px;
+}
+
+.manage-election-container h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.election-form {
+    background-color: white;
+    max-width: 500px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 40px;
+}
+
+.election-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    box-sizing: border-box;
+}
+
+.election-form button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.election-form button:hover {
+    background-color: gray;
+}
+
+.election-list {
+    max-width: 700px;
+    margin: auto;
+}
+
+.election-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.election-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.election-buttons button {
+    padding: 10px 20px;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.election-buttons button:hover {
+    background-color: gray;
+}
